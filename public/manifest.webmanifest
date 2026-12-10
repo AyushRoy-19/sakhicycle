@@ -1,7 +1,7 @@
 {
-  "name": "SakhiCycle — Period tracking, made kind",
+  "name": "SakhiCycle — Every cycle needs a Sakhi",
   "short_name": "SakhiCycle",
-  "description": "A private period tracker and learning space, with a gentle assistant that answers your questions about periods and puberty.",
+  "description": "Every cycle needs a Sakhi. A private period tracker and learning space with a gentle guide for questions about periods and puberty.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
