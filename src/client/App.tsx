@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { AuthProvider, useAuth } from './auth'
 import { navigate, usePath } from './router'
 import { Logo } from './components/Logo'
@@ -37,8 +37,14 @@ function Redirect({ to }: { to: string }) {
 function Routes() {
   const path = usePath()
   const { user, loading } = useAuth()
+  const [introFinished, setIntroFinished] = useState(false)
 
-  if (loading) return <Boot />
+  useEffect(() => {
+    const timeout = window.setTimeout(() => setIntroFinished(true), 2500)
+    return () => window.clearTimeout(timeout)
+  }, [])
+
+  if (loading || !introFinished) return <Boot />
 
   if (path === '/chat') return user ? <Redirect to="/app/guide" /> : <Chat guest />
   if (path === '/login') return user ? <Redirect to="/app" /> : <AuthPage mode="login" />
