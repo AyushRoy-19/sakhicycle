@@ -72,6 +72,7 @@ export function Chat({ guest = false }: { guest?: boolean }) {
   const [remaining, setRemaining] = useState(180)
   const [limitReached, setLimitReached] = useState(false)
   const endRef = useRef<HTMLDivElement>(null)
+  const inputRef = useRef<HTMLTextAreaElement>(null)
 
   useEffect(() => {
     let active = true
@@ -106,13 +107,21 @@ export function Chat({ guest = false }: { guest?: boolean }) {
     endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' })
   }, [messages, sending])
 
+  useEffect(() => {
+    const field = inputRef.current
+    if (!field) return
+    field.style.height = 'auto'
+    field.style.height = `${Math.min(field.scrollHeight, 140)}px`
+  }, [input])
+
   const blocked = guest && (limitReached || (started && remaining <= 0))
 
   const send = async (value: string) => {
     const text = value.trim()
-    if (!text || sending || blocked) return
+    if (!text || loading || sending || blocked) return
 
     setInput('')
+    if (inputRef.current) inputRef.current.style.height = ''
     setError(null)
     setSending(true)
     const tempId = `temp-${Date.now()}`
@@ -143,7 +152,7 @@ export function Chat({ guest = false }: { guest?: boolean }) {
         setError(caught.message)
       } else {
         setError(errorMessage(caught, 'That message did not send. Try again?'))
-        setInput(text)
+        if (!inputRef.current?.value.trim()) setInput(text)
       }
     } finally {
       setSending(false)
@@ -161,6 +170,9 @@ export function Chat({ guest = false }: { guest?: boolean }) {
     try {
       await api(endpoint, { method: 'DELETE' })
       setMessages([])
+      setInput('')
+      setError(null)
+      if (inputRef.current) inputRef.current.style.height = ''
     } catch (caught) {
       setError(errorMessage(caught, 'We could not clear the chat.'))
     }
@@ -173,23 +185,24 @@ export function Chat({ guest = false }: { guest?: boolean }) {
       <div className="chat-card">
         <div className="chat-head">
           <div>
-            <h1 className="card-title">Ask Sakhicycle</h1>
-            <p className="card-sub">{guest ? 'Free for three minutes, no account needed.' : 'Education, not medical advice.'}</p>
+            <h1 className="card-title">Chat with Sakhi</h1>
+            <p className="card-sub">{guest ? 'Free for three minutes, no account needed.' : 'Friendly cycle guide · education, not medical advice.'}</p>
           </div>
-          {guest ? (
-            <span className={`chat-countdown${blocked || remaining < 30 ? ' is-low' : ''}`}>
-              {blocked ? 'Free time ended' : `${mmss(remaining)} left`}
-            </span>
-          ) : (
-            messages.length > 0 && (
-              <button type="button" className="btn btn-ghost btn-sm" onClick={() => void clear()}>
+          <div className="chat-head-actions">
+            {guest && (
+              <span className={`chat-countdown${blocked || remaining < 30 ? ' is-low' : ''}`}>
+                {blocked ? 'Free time ended' : `${mmss(remaining)} left`}
+              </span>
+            )}
+            {messages.length > 0 && (
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => void clear()} disabled={sending}>
                 Clear chat
               </button>
-            )
-          )}
+            )}
+          </div>
         </div>
 
-        <div className="chat-scroll">
+        <div className="chat-scroll" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Conversation">
           {loading && <p className="card-sub">Opening the chat…</p>}
 
           {!loading && messages.length === 0 && (
@@ -200,7 +213,7 @@ export function Chat({ guest = false }: { guest?: boolean }) {
               </p>
               <div className="suggestions suggestions-static">
                 {STARTERS.map((starter) => (
-                  <button key={starter} type="button" className="chip" onClick={() => void send(starter)} disabled={blocked}>
+                  <button key={starter} type="button" className="chip" onClick={() => void send(starter)} disabled={loading || sending || blocked}>
                     {starter}
                   </button>
                 ))}
@@ -214,7 +227,7 @@ export function Chat({ guest = false }: { guest?: boolean }) {
                 <RichText text={message.content} />
               </div>
               <span className="msg-time">
-                {message.role === 'user' ? 'You' : 'Sakhicycle'} ·{' '}
+                {message.role === 'user' ? 'You' : 'Sakhi'} ·{' '}
                 {new Date(message.createdAt).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })}
               </span>
             </div>
@@ -223,7 +236,7 @@ export function Chat({ guest = false }: { guest?: boolean }) {
           {sending && (
             <div className="msg msg-bot">
               <div className="msg-body">
-                <p className="typing">Thinking it through…</p>
+        <p className="typing">Finding a helpful answer…</p>
               </div>
             </div>
           )}
@@ -263,19 +276,23 @@ export function Chat({ guest = false }: { guest?: boolean }) {
         ) : (
           <div className="composer">
             <textarea
+              ref={inputRef}
               value={input}
               onChange={(event) => setInput(event.target.value)}
               onKeyDown={onKeyDown}
-              placeholder="Type your question…"
+              placeholder={loading ? 'Getting your chat ready…' : 'Type your question…'}
               maxLength={800}
               rows={1}
+              disabled={loading}
               aria-label="Your message"
+              aria-describedby="composer-hint"
             />
+            <span className="composer-hint" id="composer-hint">Enter to send · Shift+Enter for a new line</span>
             <button
               type="button"
               className="btn btn-primary"
               onClick={() => void send(input)}
-              disabled={sending || input.trim().length === 0}
+              disabled={loading || sending || input.trim().length === 0}
             >
               Send
             </button>

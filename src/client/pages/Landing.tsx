@@ -3,21 +3,22 @@ import type { Phase } from '../../shared/types'
 import { addDays, formatShort, parseIso, todayIso } from '../lib/dates'
 import { Link } from '../router'
 import { CycleRing } from '../components/CycleRing'
+import { CycleJourney } from '../components/CycleJourney'
 import { Logo } from '../components/Logo'
 import { SiteHeader } from '../components/SiteHeader'
 
 const FEATURES = [
   {
-    title: 'Track it in ten seconds',
-    body: 'Mark the days you bleed, then add cramps or mood when you remember. Your calendar fills itself in.',
+    title: 'Keep the bits that matter',
+    body: 'Mark bleeding days. Add cramps or mood when you feel like it. Your calendar gathers the pieces together.',
   },
   {
-    title: 'Learn without being lectured',
-    body: 'Short, plain reads on cramps, products, school days and when to ask a doctor.',
+    title: 'Answers without the awkward',
+    body: 'Get plain-language reads on cramps, period products, school days, and when to talk with a doctor.',
   },
   {
-    title: 'Ask, then ask again',
-    body: 'The guide knows where you are in your cycle, so the answers fit your week, not a textbook.',
+    title: 'Ask one more question',
+    body: 'The guide can use your cycle notes to make answers feel relevant to your week.',
   },
 ]
 
@@ -69,11 +70,11 @@ export function Landing() {
       <main>
         <section className="hero">
           <div>
-            <p className="eyebrow">Period tracking &amp; a guide that answers</p>
-            <h1>Your period, understood.</h1>
+            <p className="eyebrow">Sakhicycle · a period tracker + guide</p>
+            <h1>A cozy corner for cycle days.</h1>
             <p className="lede">
-              A calm place to track your cycle, learn what is really going on, and ask the questions you would rather not
-              say out loud.
+              Track a little, ask anything, and take your time. No judgement, no pressure, and no need to have the words
+              figured out first.
             </p>
             <div className="hero-actions">
               <Link to="/chat" className="btn btn-primary">
@@ -153,15 +154,19 @@ export function Landing() {
           </div>
         </section>
 
+        <CycleJourney />
+
         <section className="section">
           <div className="section-head">
-            <p className="eyebrow">What you get</p>
-            <h2>Everything you need. Nothing you don&apos;t.</h2>
+            <p className="eyebrow">Little things that help</p>
+            <h2>Your own pace. Your own kind of care.</h2>
           </div>
           <div className="feature-grid">
             {FEATURES.map((feature, index) => (
               <article key={feature.title} className="feature">
-                <span className="feature-num">{String(index + 1).padStart(2, '0')}</span>
+                <span className={`feature-mark feature-mark-${index + 1}`} aria-hidden="true">
+                  {index === 0 ? '✿' : index === 1 ? '☼' : '♡'}
+                </span>
                 <h3>{feature.title}</h3>
                 <p>{feature.body}</p>
               </article>

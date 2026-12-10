@@ -17,6 +17,8 @@ import {
   findUserById,
   findUserByGoogleSub,
   getGuest,
+  getLastGuestUserChat,
+  getLastUserChat,
   getPrefs,
   hitRateLimit,
   insertChat,
@@ -477,13 +479,17 @@ app.post('/api/chat', async (c) => {
   if (!message) return c.json({ error: 'Type a question first.' }, 400)
   if (message.length > 800) return c.json({ error: 'Please keep questions under 800 characters.' }, 400)
 
-  const [days, prefs] = await Promise.all([listDays(c.env, user.id), getPrefs(c.env, user.id)])
+  const [days, prefs, previousUserMessage] = await Promise.all([
+    listDays(c.env, user.id),
+    getPrefs(c.env, user.id),
+    getLastUserChat(c.env, user.id),
+  ])
   const insights = computeInsights(days, prefs, isIsoDate(body.today) ? body.today : toIsoDate(new Date()))
   const answer = replyTo(message, {
     name: user.name.split(' ')[0] || 'there',
     cycleDay: insights.cycleDay,
     phase: insights.phase,
-  })
+  }, previousUserMessage)
 
   const userMessage = await insertChat(c.env, user.id, 'user', message)
   const assistantMessage = await insertChat(c.env, user.id, 'assistant', answer.content, answer.suggestions)
@@ -562,7 +568,10 @@ app.post('/api/guest/chat', async (c) => {
     (await createGuest(c.env, guestId, new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString()))
 
   const remaining = guestSecondsLeft(guest.created_at)
-  const used = await countGuestChats(c.env, guestId)
+  const [used, previousUserMessage] = await Promise.all([
+    countGuestChats(c.env, guestId),
+    getLastGuestUserChat(c.env, guestId),
+  ])
   if (remaining <= 0 || used >= GUEST_MAX_MESSAGES) {
     return c.json(
       {
@@ -574,7 +583,7 @@ app.post('/api/guest/chat', async (c) => {
     )
   }
 
-  const answer = replyTo(message, { name: 'there', cycleDay: null, phase: null })
+  const answer = replyTo(message, { name: 'there', cycleDay: null, phase: null }, previousUserMessage)
   const userMessage = await insertGuestChat(c.env, guestId, 'user', message)
   const assistantMessage = await insertGuestChat(c.env, guestId, 'assistant', answer.content, answer.suggestions)
 

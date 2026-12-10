@@ -88,7 +88,7 @@ export function ThemeToggle() {
   )
 }
 
-/** Heart animation is on by default; this is the only thing that turns it off. */
+/** Interface motion is on by default; this control lets visitors turn it off. */
 export function MotionToggle() {
   const [enabled, setEnabled] = useState(readMotion)
 
@@ -107,8 +107,8 @@ export function MotionToggle() {
       className="theme-toggle"
       onClick={() => setEnabled((current) => !current)}
       aria-pressed={enabled}
-      aria-label={enabled ? 'Turn the heart animation off' : 'Turn the heart animation on'}
-      title={enabled ? 'Turn the heart animation off' : 'Turn the heart animation on'}
+      aria-label={enabled ? 'Turn animations off' : 'Turn animations on'}
+      title={enabled ? 'Turn animations off' : 'Turn animations on'}
     >
       <svg
         width="15"

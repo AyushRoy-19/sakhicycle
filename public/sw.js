@@ -3,7 +3,7 @@
    last page kept as an offline fallback. Hashed build assets are cached as they
    are used. API responses are never cached: they carry personal data. */
 
-const CACHE = 'sakh-shell-v1'
+const CACHE = 'sakh-shell-v2'
 const SHELL = '/index.html'
 
 self.addEventListener('install', () => {

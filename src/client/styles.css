@@ -7,45 +7,45 @@
 :root {
   color-scheme: light;
 
-  --bg: #fbf8f7;
-  --bg-tint: #f4ebe9;
-  --surface: #ffffff;
-  --surface-2: #f8f1f0;
-  --surface-3: #f1e5e5;
+  --bg: #fff4f8;
+  --bg-tint: #ffe1ec;
+  --surface: #fffafd;
+  --surface-2: #fbe8f0;
+  --surface-3: #f4d5e3;
 
-  --ink: #1b1114;
-  --ink-2: #554049;
-  --ink-3: #86707a;
+  --ink: #382a32;
+  --ink-2: #5d4d57;
+  --ink-3: #796873;
 
-  --accent: #a51d45;
-  --accent-hover: #89163a;
-  --accent-text: #92163d;
-  --accent-soft: #fbe7ed;
+  --accent: #d96998;
+  --accent-hover: #bd4e7f;
+  --accent-text: #963c68;
+  --accent-soft: #ffe0ec;
   --accent-ink: #ffffff;
   /* large brand-painted areas: panels and banners, not controls */
-  --brand-surface: #9c1c42;
+  --brand-surface: #b7517e;
   --brand-ink: #ffffff;
 
-  --line: #eaddde;
-  --line-2: #d9c5c8;
+  --line: #efd5df;
+  --line-2: #ddb8c9;
 
-  --pos: #17654a;
+  --pos: #67517b;
   --neg: #9c281e;
   --neg-soft: #fdecea;
 
-  --ring-track: #f2e3e5;
-  --ring-menstrual: #a51d45;
-  --ring-follicular: #c9798f;
-  --ring-ovulation: #8e4a63;
-  --ring-luteal: #8d7480;
-  --ring-unknown: #d9c5c8;
+  --ring-track: #f0dce5;
+  --ring-menstrual: #d96998;
+  --ring-follicular: #e9a768;
+  --ring-ovulation: #a58abd;
+  --ring-luteal: #c99571;
+  --ring-unknown: #d8becb;
 
-  --header-bg: rgba(251, 248, 247, 0.86);
-  --shadow-1: 0 1px 2px rgba(60, 28, 38, 0.06);
+  --header-bg: rgba(255, 244, 248, 0.92);
+  --shadow-1: 0 2px 3px rgba(104, 55, 78, 0.08);
   --shadow-2:
-    0 12px 28px -20px rgba(60, 28, 38, 0.45), 0 1px 2px rgba(60, 28, 38, 0.05);
+    0 14px 28px -20px rgba(104, 55, 78, 0.24), 0 1px 2px rgba(104, 55, 78, 0.05);
   --shadow-3:
-    0 38px 80px -48px rgba(60, 28, 38, 0.55), 0 10px 26px -22px rgba(60, 28, 38, 0.3);
+    0 38px 80px -48px rgba(104, 55, 78, 0.27), 0 10px 26px -22px rgba(104, 55, 78, 0.16);
 
   --r-sm: 8px;
   --r: 12px;
@@ -74,40 +74,40 @@
 [data-theme='dark'] {
   color-scheme: dark;
 
-  --bg: #110c0e;
-  --bg-tint: #1a1216;
-  --surface: #191315;
-  --surface-2: #211a1d;
-  --surface-3: #2a2125;
+  --bg: #291d27;
+  --bg-tint: #402636;
+  --surface: #332431;
+  --surface-2: #432d3d;
+  --surface-3: #56364a;
 
-  --ink: #f7eff1;
-  --ink-2: #cbb6bd;
-  --ink-3: #96808a;
+  --ink: #fff0f6;
+  --ink-2: #e4cbd8;
+  --ink-3: #c6aaba;
 
-  --accent: #d94f74;
-  --accent-hover: #e5658a;
-  --accent-text: #ff9fb5;
-  --accent-soft: #331d25;
-  --accent-ink: #1b1114;
+  --accent: #ed86b0;
+  --accent-hover: #f5a0c1;
+  --accent-text: #ffb5d1;
+  --accent-soft: #533044;
+  --accent-ink: #321d29;
   /* a full-height panel in the bright accent would glare, so it deepens instead */
-  --brand-surface: #4a1c29;
+  --brand-surface: #8e4165;
   --brand-ink: #ffffff;
 
-  --line: #2e2429;
-  --line-2: #43353b;
+  --line: #563b4c;
+  --line-2: #745269;
 
-  --pos: #6fcca1;
-  --neg: #ff9d8e;
-  --neg-soft: #3a1e1c;
+  --pos: #d4b4ea;
+  --neg: #ffad9a;
+  --neg-soft: #493128;
 
-  --ring-track: #2c2227;
-  --ring-menstrual: #e0567c;
-  --ring-follicular: #e5a0b2;
-  --ring-ovulation: #c886a0;
-  --ring-luteal: #a8929c;
-  --ring-unknown: #43353b;
+  --ring-track: #583b4d;
+  --ring-menstrual: #f18cb5;
+  --ring-follicular: #f1bd80;
+  --ring-ovulation: #bea1d5;
+  --ring-luteal: #dfa87e;
+  --ring-unknown: #745269;
 
-  --header-bg: rgba(17, 12, 14, 0.84);
+  --header-bg: rgba(41, 29, 39, 0.93);
   --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.5);
   --shadow-2:
     0 14px 30px -22px rgba(0, 0, 0, 0.9), 0 1px 2px rgba(0, 0, 0, 0.5);
@@ -491,16 +491,13 @@ select {
   color: var(--ink);
 }
 
-.brand-mark {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  background: var(--accent);
-  color: var(--accent-ink);
-  display: grid;
-  place-items: center;
+.brand-mark-image {
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  object-fit: cover;
   flex: none;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  box-shadow: 0 2px 7px rgba(131, 64, 94, 0.12);
 }
 
 .heart {
@@ -2058,6 +2055,14 @@ textarea.input {
   gap: 14px;
 }
 
+.chat-head-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .chat-scroll {
   flex: 1;
   overflow-y: auto;
@@ -2208,7 +2213,9 @@ textarea.input {
 }
 
 .composer {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto;
   gap: 9px;
   padding: 13px 15px;
   border-top: 1px solid var(--line);
@@ -2217,7 +2224,9 @@ textarea.input {
 }
 
 .composer textarea {
-  flex: 1;
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
   min-height: 44px;
   max-height: 140px;
   resize: none;
@@ -2230,6 +2239,21 @@ textarea.input {
   transition:
     border-color 0.15s var(--ease),
     box-shadow 0.15s var(--ease);
+}
+
+.composer-hint {
+  grid-column: 1;
+  grid-row: 2;
+  padding-left: 3px;
+  color: var(--ink-3);
+  font-size: 0.68rem;
+  line-height: 1.2;
+}
+
+.composer > .btn {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
 }
 
 .composer textarea::placeholder {
@@ -2479,4 +2503,795 @@ textarea.input {
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
   }
+}
+
+/* =========================== cycle journey moment ======================== */
+
+.hero {
+  position: relative;
+  padding-top: 82px;
+  padding-bottom: 82px;
+}
+
+.hero {
+  max-width: 1240px;
+  grid-template-columns: minmax(0, 0.95fr) minmax(390px, 1.05fr);
+  gap: clamp(28px, 4vw, 58px);
+}
+
+.hero h1 {
+  max-width: 11ch;
+  font-size: clamp(3.2rem, 5.5vw, 5.3rem);
+  letter-spacing: -0.055em;
+}
+
+.hero-panel {
+  position: relative;
+  border-radius: 38px 28px 42px 28px;
+  border: 2px solid color-mix(in srgb, var(--line) 76%, var(--surface));
+  background:
+    radial-gradient(circle at 90% 8%, color-mix(in srgb, var(--ring-follicular) 20%, transparent) 0 9%, transparent 9.5%),
+    color-mix(in srgb, var(--surface) 87%, var(--bg-tint));
+  box-shadow: 0 25px 55px -42px color-mix(in srgb, var(--ring-ovulation) 72%, transparent), var(--shadow-2);
+}
+
+.eyebrow {
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.panel-label {
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.77rem;
+}
+
+.section-head h2,
+.journey-heading h2 {
+  letter-spacing: -0.045em;
+  font-size: clamp(2.2rem, 3.7vw, 3.2rem);
+}
+
+.journey-section {
+  --journey-rose: #c65a8d;
+  --journey-peach: #e2a36f;
+  --journey-sage: #a58abd;
+  --journey-cream: #f4d18b;
+  position: relative;
+  max-width: 1320px;
+  margin: 20px auto 0;
+  padding: 76px 48px 68px;
+  border: 2px solid color-mix(in srgb, var(--line) 70%, transparent);
+  border-radius: 38px 38px 58px 38px;
+  background:
+    radial-gradient(circle at 10% 8%, color-mix(in srgb, var(--ring-follicular) 20%, transparent) 0 7%, transparent 7.5%),
+    radial-gradient(circle at 88% 16%, color-mix(in srgb, var(--ring-menstrual) 15%, transparent) 0 8%, transparent 8.5%),
+    var(--surface-2);
+  box-shadow: 0 30px 70px -54px rgba(145, 72, 112, 0.28);
+}
+
+.journey-heading {
+  max-width: 44rem;
+  margin: 0 0 36px;
+  text-align: left;
+}
+
+.journey-heading h2 {
+  max-width: 17ch;
+  margin: 0;
+}
+
+.journey-heading > p:last-child {
+  max-width: 35rem;
+  margin: 13px 0 0;
+  color: var(--ink-2);
+  font-size: 1.02rem;
+}
+
+.journey-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(300px, 0.98fr);
+  gap: clamp(32px, 6vw, 78px);
+  align-items: start;
+  max-width: 1060px;
+  margin: 0 auto;
+}
+
+.journey-stage-wrap {
+  position: sticky;
+  top: 108px;
+  z-index: 1;
+  padding-top: 8px;
+}
+
+.journey-stage {
+  --phase-soft: #ffe2c4;
+  --phase-dark: var(--journey-rose);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: 365px;
+  height: clamp(365px, 36vw, 450px);
+  overflow: hidden;
+  border: 2px solid color-mix(in srgb, var(--phase-dark) 18%, var(--line));
+  border-radius: 40% 38% 34px 32px;
+  background:
+    radial-gradient(ellipse at 50% 42%, color-mix(in srgb, var(--phase-soft) 84%, var(--surface)) 0, transparent 55%),
+    linear-gradient(160deg, color-mix(in srgb, var(--surface) 60%, var(--phase-soft)), var(--surface));
+  box-shadow: 0 24px 55px -35px color-mix(in srgb, var(--phase-dark) 38%, transparent), var(--shadow-1);
+  transition: background 0.45s var(--ease), border-color 0.45s var(--ease), box-shadow 0.45s var(--ease);
+}
+
+.journey-stage[data-phase='menstrual'] {
+  --phase-soft: #ffd9cd;
+  --phase-dark: var(--journey-rose);
+}
+
+.journey-stage[data-phase='follicular'] {
+  --phase-soft: #ffe4b4;
+  --phase-dark: var(--journey-peach);
+}
+
+.journey-stage[data-phase='ovulation'] {
+  --phase-soft: #eadcf4;
+  --phase-dark: var(--journey-sage);
+}
+
+.journey-stage[data-phase='luteal'] {
+  --phase-soft: #f4e7b9;
+  --phase-dark: #d1a446;
+}
+
+.journey-stage::before,
+.journey-stage::after {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.journey-stage::before {
+  right: -12%;
+  bottom: -27%;
+  left: -10%;
+  height: 48%;
+  border-radius: 50% 52% 0 0;
+  background: color-mix(in srgb, var(--journey-sage) 32%, var(--surface));
+}
+
+.journey-stage::after {
+  right: -14%;
+  bottom: -34%;
+  left: 28%;
+  height: 52%;
+  border-radius: 54% 48% 0 0;
+  background: color-mix(in srgb, var(--journey-sage) 52%, var(--surface));
+}
+
+.scene-cloud {
+  position: absolute;
+  z-index: 0;
+  width: 72px;
+  height: 25px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 92%, white);
+  box-shadow: 0 8px 16px -13px rgba(61, 69, 46, 0.4);
+}
+
+.scene-cloud::before,
+.scene-cloud::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: inherit;
+}
+
+.scene-cloud::before { left: 9px; }
+.scene-cloud::after { right: 8px; width: 23px; height: 23px; }
+.cloud-one { top: 22%; left: 13%; transform: scale(0.84); }
+.cloud-two { top: 32%; right: 12%; transform: scale(0.65); opacity: 0.85; }
+
+.scene-ground {
+  position: absolute;
+  z-index: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 20px;
+  pointer-events: none;
+}
+
+.hill-back {
+  left: 0;
+  background: color-mix(in srgb, var(--journey-sage) 34%, transparent);
+  clip-path: polygon(0 100%, 0 48%, 12% 28%, 26% 40%, 41% 22%, 57% 44%, 72% 30%, 87% 46%, 100% 22%, 100% 100%);
+  height: 124px;
+}
+
+.hill-front {
+  right: 0;
+  height: 81px;
+  background: color-mix(in srgb, var(--journey-sage) 55%, transparent);
+  clip-path: polygon(0 100%, 0 55%, 16% 42%, 31% 59%, 48% 35%, 63% 48%, 78% 29%, 100% 44%, 100% 100%);
+}
+
+.scene-sparkle {
+  z-index: 1;
+}
+
+.journey-stage::before,
+.journey-stage::after {
+  /* The hills sit behind the toy-like flower without tilting its face. */
+  pointer-events: none;
+}
+
+.scene-sparkle {
+  position: absolute;
+  color: color-mix(in srgb, var(--phase-dark) 64%, white);
+  font-size: 1.35rem;
+  transition: color 0.5s var(--ease), transform 0.5s var(--ease);
+}
+
+.sparkle-one { top: 21%; left: 20%; }
+.sparkle-two { top: 30%; right: 19%; font-size: 1.1rem; }
+.sparkle-three { bottom: 25%; left: 25%; font-size: 2.3rem; }
+
+.cycle-orbit {
+  position: absolute;
+  z-index: 1;
+  width: 66%;
+  height: 66%;
+  border: 2px dashed color-mix(in srgb, var(--phase-dark) 24%, transparent);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.orbit-back {
+  width: 74%;
+  height: 74%;
+  opacity: 0.5;
+}
+
+.orbit-front {
+  width: 59%;
+  height: 59%;
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--phase-dark) 17%, transparent);
+}
+
+.cycle-flower {
+  position: relative;
+  z-index: 2;
+  width: 244px;
+  height: 244px;
+  transform: translateY(-9px);
+  filter: drop-shadow(4px 6px 0 #754653);
+}
+
+.flower-petal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 78px;
+  height: 127px;
+  margin: -63px 0 0 -39px;
+  border: 3px solid #754653;
+  border-radius: 52% 48% 45% 43%;
+  transform-origin: 50% 50%;
+  background: var(--petal-light);
+  box-shadow: 3px 4px 0 #754653;
+  transition: filter 0.35s var(--ease), transform 0.35s var(--ease);
+}
+
+.petal-one { --petal-light: #ff8eb1; transform: translateY(-51px); }
+.petal-two { --petal-light: #ffd36e; transform: rotate(90deg) translateY(-51px); }
+.petal-three { --petal-light: #c5a4e6; transform: rotate(180deg) translateY(-51px); }
+.petal-four { --petal-light: #ffad82; transform: rotate(270deg) translateY(-51px); }
+
+.journey-stage[data-phase='menstrual'] .petal-one,
+.journey-stage[data-phase='follicular'] .petal-two,
+.journey-stage[data-phase='ovulation'] .petal-three,
+.journey-stage[data-phase='luteal'] .petal-four {
+  filter: saturate(1.15) brightness(1.06);
+}
+
+.flower-center {
+  position: absolute;
+  z-index: 3;
+  inset: 72px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 0;
+  border: 3px solid #754653;
+  border-radius: 50%;
+  color: #49313a;
+  background: #ffe18b;
+  box-shadow: 3px 4px 0 #754653;
+}
+
+.flower-face {
+  display: block;
+  width: 55px;
+  height: 33px;
+  overflow: visible;
+}
+
+.flower-face circle,
+.flower-face path {
+  fill: #4d4135;
+  stroke: #4d4135;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.flower-face .flower-cheek {
+  fill: #ed7997;
+  stroke: none;
+  opacity: 0.72;
+}
+
+.flower-stamp {
+  display: block;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-align: center;
+  line-height: 1;
+  white-space: nowrap;
+  margin-top: -1px;
+}
+
+.sakhi-buddy {
+  position: absolute;
+  z-index: 3;
+  top: 17%;
+  right: 15%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px 7px 7px;
+  border: 2px solid #754653;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 90%, white);
+  color: var(--ink-2);
+  box-shadow: 3px 4px 0 #754653;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.sakhi-face {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  border: 2px solid #754653;
+  background: #ffe18b;
+}
+
+.sakhi-face i {
+  width: 3px;
+  height: 4px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: #49313a;
+}
+
+.sakhi-face b {
+  position: absolute;
+  bottom: 7px;
+  width: 6px;
+  height: 3px;
+  border-bottom: 1.5px solid #49313a;
+  border-radius: 0 0 8px 8px;
+}
+
+.scene-caption {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  left: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--ink-2);
+  font-size: 0.8rem;
+}
+
+.scene-caption span:first-child {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.journey-picker {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 13px auto 0;
+}
+
+.journey-choice {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 7px 11px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 560;
+  cursor: pointer;
+  transition: background 0.18s var(--ease), color 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+
+.journey-choice:hover {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.journey-choice[aria-pressed='true'] {
+  border-color: var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-1);
+}
+
+.journey-choice-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--choice-color);
+  box-shadow: inset -1px -1px 2px rgba(44, 34, 24, 0.18), inset 1px 1px 2px rgba(255, 255, 255, 0.76);
+}
+
+.journey-choice[data-phase='menstrual'] { --choice-color: var(--journey-rose); }
+.journey-choice[data-phase='follicular'] { --choice-color: var(--journey-peach); }
+.journey-choice[data-phase='ovulation'] { --choice-color: var(--journey-sage); }
+.journey-choice[data-phase='luteal'] { --choice-color: var(--journey-cream); }
+
+.journey-chapter {
+  min-height: clamp(280px, 31vh, 360px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin: 35vh 0;
+}
+
+.journey-chapter:last-child {
+  border-bottom: 0;
+}
+
+.journey-day {
+  color: var(--accent-text);
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.journey-chapter h3 {
+  max-width: 15ch;
+  margin-top: 9px;
+  font-size: clamp(1.8rem, 2.7vw, 2.45rem);
+  letter-spacing: -0.045em;
+}
+
+.journey-chapter > p:last-child {
+  max-width: 34rem;
+  margin-top: 13px;
+  color: var(--ink-2);
+  line-height: 1.72;
+  font-size: 1.02rem;
+}
+
+.journey-note {
+  max-width: 1060px;
+  margin: 0;
+  flex: 1;
+  color: var(--ink-3);
+  font-size: 0.78rem;
+}
+
+.feature {
+  min-height: 250px;
+  padding: 27px;
+  border-radius: 30px 20px 34px 22px;
+  border: 2px solid color-mix(in srgb, var(--line) 78%, transparent);
+  box-shadow: 0 14px 26px -22px rgba(55, 70, 42, 0.35);
+}
+
+.feature:nth-child(1) {
+  background: color-mix(in srgb, var(--ring-menstrual) 11%, var(--surface));
+}
+
+.feature:nth-child(2) {
+  background: color-mix(in srgb, var(--ring-follicular) 13%, var(--surface));
+}
+
+.feature:nth-child(3) {
+  background: color-mix(in srgb, var(--ring-ovulation) 13%, var(--surface));
+}
+
+.feature-mark {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 21px;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 18px 13px 19px 14px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  box-shadow: 0 6px 12px rgba(57, 57, 34, 0.12), inset 1px 2px 2px rgba(255, 255, 255, 0.7);
+}
+
+.feature-mark-1 { background: color-mix(in srgb, var(--ring-menstrual) 42%, var(--surface)); }
+.feature-mark-2 { background: color-mix(in srgb, var(--ring-follicular) 55%, var(--surface)); }
+.feature-mark-3 { background: color-mix(in srgb, var(--ring-ovulation) 42%, var(--surface)); }
+
+.feature h3 {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: -0.025em;
+}
+
+.feature p {
+  font-size: 0.97rem;
+  line-height: 1.67;
+}
+
+.cta-band {
+  border-radius: 36px 24px 38px 26px;
+  background: linear-gradient(135deg, #c96f96, #a64e7b 70%, #874064);
+}
+
+.journey-note-row {
+  max-width: 1060px;
+  margin: 19px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.garden-goodies {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px 7px 7px;
+  border: 1px solid #f0c8d9;
+  border-radius: 999px;
+  background: #fffafd;
+  box-shadow: 0 8px 20px rgba(131, 64, 94, 0.16);
+  transform: rotate(-2deg);
+  animation: goodies-float 4s ease-in-out infinite;
+  flex: none;
+}
+
+.goodie-teddy { width: 42px; height: 42px; }
+
+.goodie-chocolate {
+  display: grid;
+  grid-template-columns: repeat(2, 9px);
+  gap: 2px;
+  padding: 4px;
+  border: 2px solid #754653;
+  border-radius: 5px;
+  background: #a95d58;
+  transform: rotate(-8deg);
+}
+
+.goodie-chocolate i {
+  width: 9px;
+  height: 8px;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 2px;
+  background: linear-gradient(145deg, #be8067, #744144);
+}
+
+.goodie-heart { color: #d96998; font-size: 1.55rem; line-height: 1; }
+
+@keyframes goodies-float {
+  0%, 100% { transform: translateY(0) rotate(2deg); }
+  50% { transform: translateY(-4px) rotate(2deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .garden-goodies { animation: none; }
+}
+
+@media (max-width: 600px) {
+  .journey-note-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .garden-goodies {
+    margin-left: auto;
+  }
+}
+
+.btn {
+  border-radius: 16px;
+}
+
+.btn-primary {
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--accent-hover) 65%, #5c3028), 0 9px 18px -12px rgba(68, 40, 28, 0.5);
+  transition: transform 0.16s var(--ease), box-shadow 0.16s var(--ease), background 0.16s var(--ease);
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 color-mix(in srgb, var(--accent-hover) 65%, #5c3028), 0 12px 20px -12px rgba(68, 40, 28, 0.54);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 color-mix(in srgb, var(--accent-hover) 65%, #5c3028);
+}
+
+.app-tab[aria-current='page'] {
+  color: var(--accent-text);
+}
+
+.journey-heading .eyebrow,
+.journey-day {
+  color: var(--journey-rose);
+}
+
+.journey-choice {
+  border-radius: 15px 12px 16px 13px;
+  font-size: 0.84rem;
+  font-weight: 650;
+}
+
+.journey-choice[aria-pressed='true'] {
+  border-width: 2px;
+  border-color: color-mix(in srgb, var(--choice-color) 48%, var(--surface));
+  background: color-mix(in srgb, var(--choice-color) 16%, var(--surface));
+  box-shadow: 0 4px 10px -6px var(--choice-color);
+}
+
+@media (max-width: 1000px) {
+  .journey-section {
+    margin-right: 20px;
+    margin-left: 20px;
+    padding-right: 26px;
+    padding-left: 26px;
+  }
+
+  .journey-layout {
+    grid-template-columns: minmax(0, 0.95fr) minmax(280px, 1.05fr);
+    gap: 32px;
+  }
+
+  .journey-stage {
+    height: 360px;
+  }
+}
+
+@media (min-width: 861px) and (max-width: 1000px) {
+  .hero {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: 30px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.05rem, 5vw, 4.2rem);
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 48px;
+    padding-bottom: 52px;
+  }
+
+  .hero h1 {
+    max-width: 12ch;
+    font-size: clamp(2.8rem, 11vw, 4.2rem);
+  }
+
+  .journey-section {
+    margin: 12px 12px 0;
+    padding: 58px 18px 48px;
+    border-radius: 25px;
+  }
+
+  .journey-heading {
+    text-align: left;
+  }
+
+  .journey-heading h2 {
+    max-width: 14ch;
+  }
+
+  .journey-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .journey-stage-wrap {
+    position: relative;
+    top: auto;
+    width: 100%;
+    padding: 0;
+  }
+
+  .journey-stage {
+    min-height: 300px;
+    height: min(78vw, 360px);
+    border-radius: 24px;
+  }
+
+  .cycle-flower {
+    transform: translateY(-3px) scale(0.86);
+  }
+
+  .sakhi-buddy {
+    top: 12%;
+    right: 9%;
+  }
+
+  .journey-chapters {
+    width: 100%;
+  }
+
+  .journey-chapter {
+    min-height: 0;
+    padding: 26px 2px 28px;
+    scroll-margin: 10vh 0;
+  }
+
+  .journey-chapter:first-child {
+    padding-top: 12px;
+  }
+
+  .journey-picker {
+    gap: 3px;
+  }
+
+  .journey-choice {
+    flex: 1 1 42%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-stage,
+  .cycle-flower,
+  .flower-petal,
+  .scene-sparkle,
+  .journey-choice {
+    transition: none;
+  }
+}
+
+[data-motion='off'] {
+  scroll-behavior: auto;
+}
+
+[data-motion='off'] .journey-stage,
+[data-motion='off'] .cycle-flower,
+[data-motion='off'] .flower-petal,
+[data-motion='off'] .scene-sparkle,
+[data-motion='off'] .journey-choice {
+  transition: none;
 }

@@ -391,6 +391,15 @@ export async function listChats(env: Env, userId: string, limit = 120): Promise<
     }))
 }
 
+export async function getLastUserChat(env: Env, userId: string): Promise<string | undefined> {
+  const row = await env.DB.prepare(
+    "SELECT content FROM chats WHERE user_id = ?1 AND role = 'user' ORDER BY created_at DESC LIMIT 1",
+  )
+    .bind(userId)
+    .first<{ content: string }>()
+  return row?.content
+}
+
 export async function insertChat(
   env: Env,
   userId: string,
@@ -458,6 +467,15 @@ export async function listGuestChats(env: Env, guestId: string, limit = 40): Pro
     suggestions: parseSymptoms(row.suggestions),
     createdAt: row.created_at,
   }))
+}
+
+export async function getLastGuestUserChat(env: Env, guestId: string): Promise<string | undefined> {
+  const row = await env.DB.prepare(
+    "SELECT content FROM guest_chats WHERE guest_id = ?1 AND role = 'user' ORDER BY created_at DESC LIMIT 1",
+  )
+    .bind(guestId)
+    .first<{ content: string }>()
+  return row?.content
 }
 
 export async function countGuestChats(env: Env, guestId: string): Promise<number> {
