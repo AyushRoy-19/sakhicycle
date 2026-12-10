@@ -18,7 +18,7 @@ function Boot() {
         <span className="boot-spark boot-spark-two">♡</span>
         <span className="boot-spark boot-spark-three">✧</span>
         <span className="boot-orbit" />
-        <img className="boot-mascot" src="/sakhicycle-logo.png" alt="" />
+        <img className="boot-mascot" src="/sakhicycle-loading-logo.png" alt="" />
       </div>
       <Logo to="/" />
       <p className="boot-message">A little moment, Sakhi…</p>
