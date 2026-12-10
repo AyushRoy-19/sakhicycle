@@ -1,7 +1,7 @@
 {
-  "name": "SakhiCycle — Every cycle needs a Sakhi",
+  "name": "SakhiCycle — Cause every period needs a Sakhi",
   "short_name": "SakhiCycle",
-  "description": "Every cycle needs a Sakhi. A private period tracker and learning space with a gentle guide for questions about periods and puberty.",
+  "description": "Cause every period needs a Sakhi. A private period tracker and learning space with a gentle guide for questions about periods and puberty.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

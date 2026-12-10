@@ -70,7 +70,7 @@ export function Landing() {
       <main>
         <section className="hero">
           <div>
-            <p className="eyebrow">SakhiCycle · Every cycle needs a Sakhi.</p>
+            <p className="eyebrow">SakhiCycle · Cause every period needs a Sakhi.</p>
             <h1>A cozy corner for cycle days.</h1>
             <p className="lede">
               Track a little, ask anything, and take your time. No judgement, no pressure, and no need to have the words

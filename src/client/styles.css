@@ -3384,3 +3384,14 @@ textarea.input {
 [data-motion='off'] .journey-choice {
   transition: none;
 }
+
+/* Keep button feedback clear and still; motion stays in the illustrated scene. */
+button,
+.btn,
+button:hover,
+button:active,
+.btn:hover,
+.btn:active {
+  transition: none !important;
+  transform: none !important;
+}
