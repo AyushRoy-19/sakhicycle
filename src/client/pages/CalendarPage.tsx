@@ -60,7 +60,7 @@ export function CalendarPage() {
             <p className="eyebrow">Calendar</p>
             <h1>Your month at a glance.</h1>
             <p className="dash-lede">
-              Period days in rose, the days Sakhicycle expects outlined, and everything you have logged in between. Tap any
+              Period days in rose, the days SakhiCycle expects outlined, and everything you have logged in between. Tap any
               day to add or edit it.
             </p>
           </div>

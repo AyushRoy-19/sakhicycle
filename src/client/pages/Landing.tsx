@@ -70,7 +70,7 @@ export function Landing() {
       <main>
         <section className="hero">
           <div>
-            <p className="eyebrow">Sakhicycle · a period tracker + guide</p>
+            <p className="eyebrow">SakhiCycle · a period tracker + guide</p>
             <h1>A cozy corner for cycle days.</h1>
             <p className="lede">
               Track a little, ask anything, and take your time. No judgement, no pressure, and no need to have the words
@@ -216,7 +216,7 @@ export function Landing() {
           <div className="cta-band">
             <div>
               <h2>Start with today.</h2>
-              <p>Log one day and Sakhicycle starts learning your rhythm.</p>
+              <p>Log one day and SakhiCycle starts learning your rhythm.</p>
             </div>
             <Link to="/signup" className="btn btn-primary">
               Create your account

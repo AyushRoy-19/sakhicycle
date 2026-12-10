@@ -56,7 +56,7 @@ export function Shell({ children, fixed = false }: { children: ReactNode; fixed?
       </header>
       {children}
       <footer className="app-footer">
-        Sakhicycle is an education and tracking tool, not medical advice. For anything urgent, talk to a trusted adult or a
+        SakhiCycle is an education and tracking tool, not medical advice. For anything urgent, talk to a trusted adult or a
         doctor.
       </footer>
     </div>

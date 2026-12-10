@@ -77,7 +77,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
         </div>
         <div className="auth-form-wrap">
           <p className="eyebrow">{isSignup ? 'Create your account' : 'Welcome back'}</p>
-          <h1>{isSignup ? 'A calmer way to track.' : 'Sign in to Sakhicycle.'}</h1>
+          <h1>{isSignup ? 'A calmer way to track.' : 'Sign in to SakhiCycle.'}</h1>
           <p className="auth-lede">
             {isSignup
               ? 'Your cycle, your notes, your questions. Private, and free to start.'
@@ -179,7 +179,7 @@ export function AuthPage({ mode }: { mode: 'login' | 'signup' }) {
 
           {passwordEnabled && (
             <p className="auth-switch">
-              {isSignup ? 'Already have an account? ' : 'New to Sakhicycle? '}
+              {isSignup ? 'Already have an account? ' : 'New to SakhiCycle? '}
               <Link to={isSignup ? '/login' : '/signup'} className="text-link">
                 {isSignup ? 'Sign in' : 'Create one'}
               </Link>

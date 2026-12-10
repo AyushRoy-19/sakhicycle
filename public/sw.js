@@ -1,4 +1,4 @@
-/* Sakhicycle service worker.
+/* SakhiCycle service worker.
    Pages are network-first so a new deploy is picked up immediately, with the
    last page kept as an offline fallback. Hashed build assets are cached as they
    are used. API responses are never cached: they carry personal data. */

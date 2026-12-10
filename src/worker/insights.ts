@@ -75,7 +75,7 @@ export function computeInsights(days: DayLog[], prefs: CycleSettings, today: str
       predictedPeriodDays: [],
       loggedCycles: 0,
       source,
-      note: 'Log the first day of your last period and Sakhicycle can start predicting your next one.',
+      note: 'Log the first day of your last period and SakhiCycle can start predicting your next one.',
     }
   }
 

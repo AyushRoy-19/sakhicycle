@@ -308,7 +308,7 @@ export function Chat({ guest = false }: { guest?: boolean }) {
         <SiteHeader />
         {thread}
         <footer className="app-footer">
-          Sakhicycle is an education tool, not medical advice. For anything urgent, talk to a trusted adult or a doctor.
+          SakhiCycle is an education tool, not medical advice. For anything urgent, talk to a trusted adult or a doctor.
         </footer>
       </div>
     )

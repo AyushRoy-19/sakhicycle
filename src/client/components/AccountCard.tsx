@@ -72,7 +72,7 @@ export function AccountCard() {
         <div className="danger-zone">
           <p>
             <strong>This cannot be undone.</strong> Your cycle logs, symptoms, notes, settings and chat history will be
-            erased from Sakhicycle, and you will be signed out.
+            erased from SakhiCycle, and you will be signed out.
           </p>
 
           <div className="field">

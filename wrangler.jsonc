@@ -17,7 +17,7 @@
     }
   ],
   "vars": {
-    "APP_NAME": "Sakhicycle",
+    "APP_NAME": "SakhiCycle",
     // Google sign-in only: the free Workers plan allows 10 ms of CPU per request,
     // and password hashing does not fit inside that budget.
     "PASSWORD_AUTH": "off"

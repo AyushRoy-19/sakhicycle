@@ -29,7 +29,7 @@ function LegalLayout({
         <div className="article-body">{children}</div>
         <p className="legal-back">
           <Link to="/" className="text-link">
-            ← Back to Sakhicycle
+            ← Back to SakhiCycle
           </Link>
         </p>
       </main>
@@ -55,7 +55,7 @@ export function Privacy() {
     <LegalLayout
       eyebrow="Privacy"
       title="Privacy policy"
-      lede="Sakhicycle holds some of the most personal information there is. Here is exactly what we keep, why, and how to get rid of it."
+      lede="SakhiCycle holds some of the most personal information there is. Here is exactly what we keep, why, and how to get rid of it."
     >
       <section>
         <h2>The short version</h2>
@@ -118,7 +118,7 @@ export function Privacy() {
         <h2>Who else sees your data</h2>
         <ul className="legal-list">
           <li>
-            <strong>Google</strong> handles the sign-in. It learns that you signed in to Sakhicycle and gives us your name,
+            <strong>Google</strong> handles the sign-in. It learns that you signed in to SakhiCycle and gives us your name,
             email and account identifier. Google&apos;s own privacy policy covers its side.
           </li>
           <li>
@@ -171,7 +171,7 @@ export function Privacy() {
       <section>
         <h2>Younger users</h2>
         <p>
-          Sakhicycle is written for teenagers as well as adults, but it is not directed at children under 13. If you are below
+          SakhiCycle is written for teenagers as well as adults, but it is not directed at children under 13. If you are below
           the age at which you can agree to a service like this where you live, please use it with a parent or guardian.
         </p>
       </section>
@@ -199,12 +199,12 @@ export function Terms() {
     <LegalLayout
       eyebrow="Terms"
       title="Terms of use"
-      lede="The plain-language agreement for using Sakhicycle. Nothing here is meant to catch you out."
+      lede="The plain-language agreement for using SakhiCycle. Nothing here is meant to catch you out."
     >
       <section>
-        <h2>What Sakhicycle is</h2>
+        <h2>What SakhiCycle is</h2>
         <p>
-          Sakhicycle is a period tracker and an education tool. You log days, it works out roughly where you are in your cycle,
+          SakhiCycle is a period tracker and an education tool. You log days, it works out roughly where you are in your cycle,
           and a written guide answers common questions. It is not a medical device, it does not diagnose anything, and it is
           not a method of contraception.
         </p>
@@ -214,7 +214,7 @@ export function Terms() {
         <h2>Who can use it</h2>
         <p>
           You need to be at least 13. If you are below the age at which you can agree to a service like this where you live,
-          use Sakhicycle with a parent or guardian&apos;s agreement.
+          use SakhiCycle with a parent or guardian&apos;s agreement.
         </p>
       </section>
 
@@ -222,7 +222,7 @@ export function Terms() {
         <h2>Your account</h2>
         <p>
           Accounts are created through Google sign-in only. Keep access to your Google account secure, because anyone who can
-          use it can use your Sakhicycle account. One account per person, please, and use your own details.
+          use it can use your SakhiCycle account. One account per person, please, and use your own details.
         </p>
       </section>
 
@@ -237,7 +237,7 @@ export function Terms() {
       <section>
         <h2>Using it fairly</h2>
         <ul className="legal-list">
-          <li>Do not use Sakhicycle for anything unlawful, or to harm or impersonate someone else.</li>
+          <li>Do not use SakhiCycle for anything unlawful, or to harm or impersonate someone else.</li>
           <li>Do not attempt to break, overload or probe the service, or access another person&apos;s account or data.</li>
           <li>Do not scrape, copy or resell the guide&apos;s written content.</li>
           <li>Do not use it in a medical emergency — call your local emergency number instead.</li>
@@ -266,7 +266,7 @@ export function Terms() {
       <section>
         <h2>Availability and changes</h2>
         <p>
-          Sakhicycle is free and offered as it is. We cannot promise it will always be available or that a feature will never
+          SakhiCycle is free and offered as it is. We cannot promise it will always be available or that a feature will never
           change or be withdrawn. Where we can, we will give notice of significant changes in the app.
         </p>
       </section>
@@ -282,7 +282,7 @@ export function Terms() {
       <section>
         <h2>Liability</h2>
         <p>
-          As far as the law allows, we are not liable for indirect or consequential loss arising from your use of Sakhicycle.
+          As far as the law allows, we are not liable for indirect or consequential loss arising from your use of SakhiCycle.
           Nothing in these terms limits rights you have under consumer law where you live, or liability that cannot lawfully
           be excluded.
         </p>
@@ -290,7 +290,7 @@ export function Terms() {
 
       <section>
         <h2>Changes to these terms</h2>
-        <p>If these terms change, we will update this page and its date. Continuing to use Sakhicycle means accepting the
+        <p>If these terms change, we will update this page and its date. Continuing to use SakhiCycle means accepting the
           current version.</p>
       </section>
 

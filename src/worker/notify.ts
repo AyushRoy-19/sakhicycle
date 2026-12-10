@@ -7,7 +7,7 @@ import { escapeHtml } from './html'
  * Resend's shared sender needs no domain verification; it can only deliver to the
  * inbox that owns the Resend account, which covers owner-only signup alerts.
  */
-const FROM = 'Sakhicycle <onboarding@resend.dev>'
+const FROM = 'SakhiCycle <onboarding@resend.dev>'
 
 /** Comma-separated SIGNUP_ALERT_TO values, trimmed. Empty when unset. */
 function recipients(value: string | undefined): string[] {
@@ -24,7 +24,7 @@ async function sendSignupAlert(env: Env, user: PublicUser): Promise<void> {
 
   const method = user.hasPassword ? 'email and password' : 'Google'
   const html = `<div style="font-family:system-ui,sans-serif;color:#2a1219">
-  <h2 style="margin:0 0 12px;color:#b4234c">New Sakhicycle signup</h2>
+  <h2 style="margin:0 0 12px;color:#b4234c">New SakhiCycle signup</h2>
   <p style="margin:0 0 4px"><strong>${escapeHtml(user.name)}</strong></p>
   <p style="margin:0 0 4px">${escapeHtml(user.email)}</p>
   <p style="margin:0 0 4px;color:#6b4a53">${escapeHtml(new Date(user.createdAt).toUTCString())} (UTC)</p>
@@ -38,7 +38,7 @@ async function sendSignupAlert(env: Env, user: PublicUser): Promise<void> {
       body: JSON.stringify({
         from: FROM,
         to,
-        subject: `New Sakhicycle signup: ${user.name}`,
+        subject: `New SakhiCycle signup: ${user.name}`,
         html,
       }),
     })
