@@ -12,9 +12,17 @@ import { Privacy, Terms } from './pages/Legal'
 
 function Boot() {
   return (
-    <div className="boot">
+    <div className="boot" role="status" aria-live="polite">
+      <div className="boot-scene" aria-hidden="true">
+        <span className="boot-spark boot-spark-one">✦</span>
+        <span className="boot-spark boot-spark-two">♡</span>
+        <span className="boot-spark boot-spark-three">✧</span>
+        <span className="boot-orbit" />
+        <img className="boot-mascot" src="/sakhicycle-logo.png" alt="" />
+      </div>
       <Logo to="/" />
-      <p className="card-sub">Loading…</p>
+      <p className="boot-message">A little moment, Sakhi…</p>
+      <div className="boot-dots" aria-hidden="true"><i /><i /><i /></div>
     </div>
   )
 }

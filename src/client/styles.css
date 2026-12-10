@@ -440,8 +440,97 @@ select {
   display: grid;
   place-content: center;
   justify-items: center;
-  gap: 12px;
-  padding: 24px;
+  align-content: center;
+  gap: 8px;
+  padding: 32px 24px;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 50% 46%, var(--surface) 0 18%, transparent 52%),
+    radial-gradient(ellipse at 16% 18%, var(--accent-soft), transparent 36%),
+    radial-gradient(ellipse at 88% 82%, var(--bg-tint), transparent 34%),
+    var(--bg);
+}
+
+.boot-scene {
+  width: 180px;
+  height: 154px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  margin-bottom: 2px;
+}
+
+.boot-mascot {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  z-index: 1;
+  filter: drop-shadow(0 12px 15px rgba(139, 74, 110, 0.18));
+  animation: boot-float 2.8s ease-in-out infinite;
+}
+
+.boot-orbit {
+  position: absolute;
+  width: 145px;
+  height: 54px;
+  border: 1.5px solid var(--line-2);
+  border-radius: 50%;
+  transform: rotate(-12deg);
+  opacity: 0.72;
+}
+
+.boot-spark {
+  position: absolute;
+  color: var(--accent);
+  line-height: 1;
+  animation: boot-twinkle 1.8s ease-in-out infinite;
+}
+
+.boot-spark-one { top: 18px; left: 28px; font-size: 22px; }
+.boot-spark-two { top: 27px; right: 19px; font-size: 20px; animation-delay: .35s; }
+.boot-spark-three { bottom: 20px; right: 36px; font-size: 15px; animation-delay: .7s; }
+
+.boot-message {
+  margin: 5px 0 0;
+  color: var(--ink-2);
+  font-size: 0.95rem;
+}
+
+.boot-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 15px;
+  margin-top: 3px;
+}
+
+.boot-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: boot-dot 1s ease-in-out infinite;
+}
+
+.boot-dots i:nth-child(2) { animation-delay: .14s; }
+.boot-dots i:nth-child(3) { animation-delay: .28s; }
+
+@keyframes boot-float {
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+
+@keyframes boot-twinkle {
+  50% { opacity: .45; transform: scale(.8) rotate(12deg); }
+}
+
+@keyframes boot-dot {
+  50% { opacity: .35; transform: translateY(-3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boot-mascot, .boot-spark, .boot-dots i { animation: none; }
 }
 
 .boot .card-sub {
