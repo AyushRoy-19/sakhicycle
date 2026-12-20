@@ -23,6 +23,8 @@ SakhiCycle provides general information and predictions for educational purposes
 
 Contributions, issues, and feature requests are welcome. Feel free to open an issue or submit a pull request.
 
-## License
+## License & Usage
+Copyright © 2026 Ayush Roy. All rights reserved.
 
-Add your license here (e.g., MIT).
+You are welcome to take inspiration from the concepts and ideas in this project, but copying, modifying, or redistributing the source code is not permitted without explicit permission.
+
